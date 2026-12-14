@@ -3,8 +3,8 @@ module github.com/nhymxu/go-boilerplate
 go 1.27.4
 
 require (
-	github.com/getsentry/sentry-go v0.50.0
-	github.com/getsentry/sentry-go/echo v0.50.0
+	github.com/getsentry/sentry-go v0.50.1
+	github.com/getsentry/sentry-go/echo v0.50.1
 	github.com/jinzhu/copier v0.4.0
 	github.com/labstack/echo/v5 v5.4.6
 	github.com/lmittmann/tint v1.2.1
