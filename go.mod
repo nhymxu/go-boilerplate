@@ -11,7 +11,7 @@ require (
 	github.com/nhymxu/gommon v0.0.0-20260806031531-7b6430bdec4a
 	github.com/samber/slog-multi v1.9.0
 	github.com/samber/slog-sentry/v2 v2.11.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.16.0
 )
 
 require (
